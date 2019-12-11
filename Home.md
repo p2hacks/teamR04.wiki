@@ -11,4 +11,5 @@ back
  - t4t5u0
    
 # memo
- - 推奨Androidバージョンは8.0 
+ - 推奨Androidバージョンは8.0
+ - 新しい環境でAppをデバッグしたい場合は @Atria64 に連絡すること 
