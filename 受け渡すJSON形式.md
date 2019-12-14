@@ -7,9 +7,9 @@
 # RasPiからのKeyと型
 | Key | 型 |
 |:---|:---:|
-|id |int[] |
-|latitude |float[] | 
-|longitude |float[] |
+|id |int |
+|latitude |float | 
+|longitude |float |
 
 # 例
 ```
