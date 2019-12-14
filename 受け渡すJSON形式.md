@@ -27,9 +27,15 @@
 ]
 ```
 
-# アクセスするUrl
+# GET
 | Url | 動作 |
 |:---|:---:|
 |サーバ用IP/get_json |要求されるすべてのJSONデータを返す |
+|サーバ用IP/Valus |すべて落とす |
 |ハード用IP/get_data |RazPIのJSONデータを返す |
 |ハード用IP/ |疎通確認 |
+
+# POST
+| Url | 動作 |
+|:---|:---:|
+|サーバ用IP/down |落としたいidをPOSTで落ちる |
