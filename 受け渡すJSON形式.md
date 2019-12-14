@@ -1,3 +1,16 @@
+# GET
+| Url | 動作 |
+|:---|:---:|
+|サーバ用IP/get_json |要求されるすべてのJSONデータを返す |
+|サーバ用IP/Valus |すべて落とす |
+|ハード用IP/get_data |RazPIのJSONデータを返す |
+|ハード用IP/ |疎通確認 |
+
+# POST
+| Url | 動作 |
+|:---|:---:|
+|サーバ用IP/down |落としたいidをPOSTで落ちる |
+
 # 対象issue
 [JSONの形式を決める #31](https://github.com/p2hacks/teamR04/issues/31)
 # 画像
@@ -26,16 +39,3 @@
     }
 ]
 ```
-
-# GET
-| Url | 動作 |
-|:---|:---:|
-|サーバ用IP/get_json |要求されるすべてのJSONデータを返す |
-|サーバ用IP/Valus |すべて落とす |
-|ハード用IP/get_data |RazPIのJSONデータを返す |
-|ハード用IP/ |疎通確認 |
-
-# POST
-| Url | 動作 |
-|:---|:---:|
-|サーバ用IP/down |落としたいidをPOSTで落ちる |
