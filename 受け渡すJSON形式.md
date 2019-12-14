@@ -3,13 +3,13 @@
 |:---|:---:|:---:|
 |サーバ用IP/get_json |要求されるすべてのJSONデータを返す |　済　|
 |サーバ用IP/Valus |すべて落とす | 未 |
-|ハード用IP/get_data |RasPiのJSONデータを返す |  |
-|ハード用IP/ |疎通確認 |  |
+|ハード用IP/set_info|RasPiのJSONデータを返す | 済 |
+|ハード用IP/ |疎通確認 | 未 |
 
 # POST
-| Url | 動作 |
-|:---|:---:|
-|サーバ用IP/down |落としたいidをPOSTで落ちる |
+| Url | 動作 |　実装　|
+|:---|:---:|:---:|
+|サーバ用IP/down |落としたいidをPOSTで落ちる | 未 |
 
 # 対象issue
 [JSONの形式を決める #31](https://github.com/p2hacks/teamR04/issues/31)
