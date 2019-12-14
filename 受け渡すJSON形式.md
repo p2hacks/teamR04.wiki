@@ -7,8 +7,26 @@
 # RasPiからのKeyと型
 | Key | 型 |
 |:---|:---:|
-|id |int |
-|latitude |float | 
-|longitude |float |
-|status |bool |
+|id |int[] |
+|latitude |float[] | 
+|longitude |float[] |
 
+# 例
+```
+{
+    "id_list": [
+        1,
+        2
+    ],
+    "locations": {
+        "latitude_list": [
+            41.8418174,
+            41.7969778
+        ],
+        "longitude_list": [
+            140.7669687,
+            140.7547704
+        ]
+    }
+}
+```
