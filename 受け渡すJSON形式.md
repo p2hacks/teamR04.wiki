@@ -30,4 +30,6 @@
 # アクセスするUrl
 | Url | 動作 |
 |:---|:---:|
-|url/get_json |要求されるすべてのJSONデータを返す |
+|サーバ用IP/get_json |要求されるすべてのJSONデータを返す |
+|ハード用IP/get_data |RazPIのJSONデータを返す |
+|ハード用IP/ |疎通確認 |
