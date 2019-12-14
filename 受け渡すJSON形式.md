@@ -13,22 +13,18 @@
 
 # 例
 ```
-{
-    "id_list": [
-        1,
-        2
-    ],
-    "locations": {
-        "latitude_list": [
-            41.8418174,
-            41.7969778
-        ],
-        "longitude_list": [
-            140.7669687,
-            140.7547704
-        ]
+[
+    {
+        "id_list": 1,
+        "latitude_list": 41.8418174,
+        "longitude_list": 140.7669687
+    },
+    {
+        "id_list": 2,
+        "latitude_list": 41.7969778,
+        "longitude_list": 140.7547704
     }
-}
+]
 ```
 
 # アクセスするUrl
