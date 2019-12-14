@@ -15,14 +15,14 @@
 ```
 [
     {
-        "id_list": 1,
-        "latitude_list": 41.8418174,
-        "longitude_list": 140.7669687
+        "id": 1,
+        "latitude": 41.8418174,
+        "longitude": 140.7669687
     },
     {
-        "id_list": 2,
-        "latitude_list": 41.7969778,
-        "longitude_list": 140.7547704
+        "id": 2,
+        "latitude": 41.7969778,
+        "longitude": 140.7547704
     }
 ]
 ```
