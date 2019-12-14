@@ -1,10 +1,10 @@
 # GET
-| Url | 動作 |
-|:---|:---:|
-|サーバ用IP/get_json |要求されるすべてのJSONデータを返す |
-|サーバ用IP/Valus |すべて落とす |
-|ハード用IP/get_data |RazPIのJSONデータを返す |
-|ハード用IP/ |疎通確認 |
+| Url | 動作 | 実装 |
+|:---|:---:|:---:|
+|サーバ用IP/get_json |要求されるすべてのJSONデータを返す |　済　|
+|サーバ用IP/Valus |すべて落とす | 未 |
+|ハード用IP/get_data |RazPIのJSONデータを返す |  |
+|ハード用IP/ |疎通確認 |  |
 
 # POST
 | Url | 動作 |
